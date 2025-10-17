@@ -1,0 +1,16 @@
+---
+bool: true
+boolstring: 'false'
+dict:
+  dict: value
+  list-in-dict:
+  - nested-list1
+  - nested-list2
+float: 1.23
+int: 123
+key: value
+list:
+- list1
+- list2
+- dict-in-list: value
+string-with-specials: Test!@#$%^&*()-_=+[]{};:,<.>/?\'"`~
