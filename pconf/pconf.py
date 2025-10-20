@@ -146,4 +146,4 @@ class Pconf(object):
         In case of the need for multiple configurations this can be used to
         reset everything to a blank slate and start over.
         """
-        del cls.__hierarchy[:]  # instead of clear() to maintain 2.7 compatibility
+        cls.__hierarchy = []
